@@ -33,6 +33,7 @@ Before making changes, read `CONTRIBUTING.md` and run `just --list` to learn the
 ### Code Comments
 
 - Do NOT write code comments unless explicitly permitted by the user
+- Docstrings on public APIs are exempt from this rule and are allowed
 - Let the code speak for itself; let the fixtures document the behavior
 - Code = How, Fixtures = What, Commit messages = Why
 
